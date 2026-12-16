@@ -1,0 +1,49 @@
+# robots.txt — About Foot (어바웃풋) foot care, Changwon, Korea
+# AI search (ChatGPT, Gemini, Claude, Perplexity, Copilot) and search engines are all welcome.
+
+User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT · SearchGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google (Gemini · AI Overviews)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Microsoft (Bing · Copilot)
+User-agent: Bingbot
+Allow: /
+
+# Naver · Daum (Korea)
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+Sitemap: https://aboutfootkr-wq.github.io/aboutfoot-global/sitemap.xml

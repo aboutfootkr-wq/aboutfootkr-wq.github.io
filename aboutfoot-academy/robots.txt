@@ -1,0 +1,49 @@
+# robots.txt — 어바웃풋 아카데미 (About Foot Academy)
+# AI 검색(ChatGPT·Gemini·Claude·Perplexity·Copilot)과 검색엔진 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT · SearchGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google (Gemini · AI Overviews)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Microsoft (Bing · Copilot)
+User-agent: Bingbot
+Allow: /
+
+# 네이버 · 다음
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+Sitemap: https://aboutfootkr-wq.github.io/aboutfoot-academy/sitemap.xml

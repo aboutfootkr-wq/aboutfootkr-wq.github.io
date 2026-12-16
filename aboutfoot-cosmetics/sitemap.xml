@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/assets/lotion-120ml.jpg</image:loc>
+      <image:title>마치현 풋 베리어 로션 120ml</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/assets/lotion-homecare.jpg</image:loc>
+      <image:title>마치현 풋 베리어 로션 홈케어</image:title>
+    </image:image>
+  </url>
+</urlset>
