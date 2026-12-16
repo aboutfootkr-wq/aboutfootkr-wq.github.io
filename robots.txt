@@ -1,0 +1,51 @@
+# robots.txt — 어바웃풋 (About Foot) · aboutfootkr-wq.github.io
+# 문제성 발 관리 · 원장 교육 아카데미 · 발 화장품 · 외국인(방한객) 비의료 발관리
+# 검색엔진과 AI 검색(ChatGPT · Gemini · Claude · Perplexity · Copilot · 네이버) 모두 허용합니다.
+
+User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT · SearchGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google (검색 · Gemini · AI Overviews)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Microsoft (Bing · Copilot)
+User-agent: Bingbot
+Allow: /
+
+# 네이버 · 다음
+User-agent: Yeti
+Allow: /
+
+User-agent: Daum
+Allow: /
+
+# 이 사이트맵은 루트와 4개 하위 사이트의 모든 페이지를 포함합니다.
+Sitemap: https://aboutfootkr-wq.github.io/sitemap.xml

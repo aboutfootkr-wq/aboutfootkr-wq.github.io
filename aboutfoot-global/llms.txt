@@ -13,6 +13,7 @@
 - Hours: by appointment — call to confirm
 - Language: Korean; a translation app works well for a consultation
 - Payment: ask when booking
+- Getting here: Masan Station (마산역, KTX from Seoul and Suseo) about 2.4 km — 5 minutes by taxi; Gimhae International Airport (PUS) about 50 km — roughly 50 minutes by car; central Busan about 58 km — roughly an hour by car
 
 ## Services
 
@@ -21,6 +22,12 @@
 - Callus and cracked heels: graded reduction, moisturising and footwear advice based on pressure distribution.
 - Corns: pressure-point assessment and reduction; wart-like lesions are referred to a clinic.
 - Retention care: straight / W-shaped wire and silk to reduce recurrence after correction.
+
+## For visitors and travellers
+
+About Foot is a foot care studio, not a clinic and not a medical-tourism provider. Foreign residents and people travelling through Korea (Busan, Changwon, Gyeongsangnam-do) are welcome for the same non-medical care local clients receive. Sessions are by appointment and held one-on-one; call +82 55 256 7396 with the dates you are in Korea, or ask a hotel front desk or Korean-speaking friend to call for you. The studio works in Korean; Papago or Google Translate is fine, and explanations are kept short and visual. No online booking or messenger channel is listed — the phone is the booking channel.
+
+What we cannot do: no diagnosis, no prescription, no surgery, no medical certificate or doctor's note, no insurance billing, no medical-visa or medical-tourism paperwork. Swelling, redness, pus, bleeding, fever or severe pain, diabetes, peripheral vascular disease, weakened immunity or blood thinners mean a hospital or clinic first.
 
 ## Safety and referral
 
@@ -38,8 +45,12 @@ We do not diagnose or treat disease. Swelling, redness, pus, bleeding or granula
 - Cost? — Quoted at consultation, with the follow-up interval and total period explained.
 - Diabetes? — Speak to a doctor first and tell us at the consultation.
 - Location? — 202, Dinos Building, 77 Yongma-ro, Masanhappo-gu, Changwon, in the Masan area, reachable from Busan and Gyeongnam.
+- Coming from Busan? — About 58 km, roughly an hour by car; by train, get off at Masan Station and take a taxi about 5 minutes.
+- Medical tourism? — No. Non-medical foot care only; no diagnosis, treatment, medical certificates or insurance paperwork.
 
 ## Korean sites
+
+- [About Foot hub](https://aboutfootkr-wq.github.io/): what the studio does across its four areas (care, education, products, English guide)
 
 - [Changwon foot care studio (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-changwon/): 내성발톱 교정·무좀 발톱·각질·티눈
 - [About Foot Academy (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-academy/): 8-week professional training for salon owners
