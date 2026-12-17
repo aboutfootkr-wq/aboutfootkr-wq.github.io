@@ -3442,8 +3442,11 @@
   let chimeTimer = null;
   let transitionTimer = null;
 
-  const BGM_BASE = 0.22;
-  const BGM_DUCK = 0.08;
+  /* The music file itself is mastered as a bed (about 7 dB under the voice), because
+     iOS never applies a media element's volume. The gain here only shapes it further
+     on devices that do honour volume. */
+  const BGM_BASE = 0.5;
+  const BGM_DUCK = 0.16;
   let bgmWanted = false;
   let bgmDucked = false;
   let bgmFadeTimer = null;
