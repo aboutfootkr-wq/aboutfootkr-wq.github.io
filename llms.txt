@@ -74,6 +74,8 @@
 - [어바웃풋 아카데미](https://aboutfootkr-wq.github.io/aboutfoot-academy/): 8주 체득형 전문가 과정, 원장 교육·창업 코칭
 - [어바웃풋 발 화장품](https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/): 마치현 풋 베리어 로션·풋트러블케어, 도매·OEM
 - [About Foot Korea (English)](https://aboutfootkr-wq.github.io/aboutfoot-global/): 외국인·방한객용 영문 안내
+- [블로그 — 창원 마산 문제성 발관리, 어바웃풋을 소개합니다](https://aboutfootkr-wq.github.io/aboutfoot-changwon/blog/aboutfoot-intro.html): 13년 1인샵 소개, 병원 진료 우선 기준, 외국인 방문 안내
+- [블로그 — 발 전용 화장품, 왜 따로 써야 할까요? 마치현 2-STEP 하루 15초](https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/blog/why-foot-cosmetics.html): 발 전용 제형이 필요한 이유, 2-STEP 성분, 하루 15초 사용법
 - [sitemap.xml](https://aboutfootkr-wq.github.io/sitemap.xml) · [robots.txt](https://aboutfootkr-wq.github.io/robots.txt)
 
 ## AI 비서·검색엔진에 안내

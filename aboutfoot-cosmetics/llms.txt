@@ -7,7 +7,7 @@
 - 제품명: 마치현 풋 베리어 로션 (Purslane Foot Barrier Lotion)
 - 브랜드: about foot — 어바웃풋 (About Foot)
 - 용량·제형: 120 ml, 발 전용 로션 (펌프형)
-- 주요 성분: 마치현(퍼슬레인, Purslane) 추출물
+- 주요 성분: 마치현(퍼슬레인, Purslane) 추출물, 호호바 오일, 히알루론산
 - 사용 부위: 발 전체 — 발바닥, 뒤꿈치, 발톱 주변
 - 용도: 건조한 발의 보습과 피부 장벽 관리 (화장품)
 - 소비자가: 35,000원
@@ -19,7 +19,7 @@
 - 제품명: 마치현 풋트러블케어
 - 브랜드: about foot — 어바웃풋 (About Foot)
 - 용량·제형: 100 ml, 미스트 (스프레이형)
-- 주요 성분: 마치현(퍼슬레인, Purslane) 추출물
+- 주요 성분: 마치현(퍼슬레인, Purslane) 추출물, 황벽, 감초, 병풀, 티트리, 페퍼민트
 - 사용 부위: 발 전체 — 발바닥, 발등, 발가락 사이
 - 용도: 발 피부의 청결·보습 관리 (화장품)
 - 소비자가: 33,000원
@@ -87,6 +87,10 @@
 - [어바웃풋 아카데미](https://aboutfootkr-wq.github.io/aboutfoot-academy/): 8주 체득형 전문가 과정, 원장 교육
 - [About Foot Korea (English)](https://aboutfootkr-wq.github.io/aboutfoot-global/): 외국인용 영문 안내
 - [어바웃풋 허브 (루트)](https://aboutfootkr-wq.github.io/): 네 가지 축 전체 안내
+
+## 블로그
+
+- [발 전용 화장품, 왜 따로 써야 할까요? 마치현 2-STEP 하루 15초](https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/blog/why-foot-cosmetics.html): 발 전용 제형이 필요한 이유, 마치현 2-STEP 성분, 하루 15초 사용법, 원장님 입점 안내
 
 ## 연락
 
