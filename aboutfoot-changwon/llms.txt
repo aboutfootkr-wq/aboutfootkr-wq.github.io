@@ -51,6 +51,10 @@
 - [About Foot Korea (English)](https://aboutfootkr-wq.github.io/aboutfoot-global/): 외국인·여행자용 영문 안내
 - [어바웃풋 허브 (루트)](https://aboutfootkr-wq.github.io/): 네 가지 축 전체 안내
 
+## 블로그
+
+- [창원 마산 문제성 발관리, 어바웃풋을 소개합니다](https://aboutfootkr-wq.github.io/aboutfoot-changwon/blog/aboutfoot-intro.html): 13년 1인샵 어바웃풋 소개, 일하는 방식 세 가지(원인부터 묻기·병원 진료를 먼저 안내하는 기준·집에서 이어지는 홈케어), 외국인(방한객) 방문 안내
+
 ## 연락
 
 - 전화: 055-256-7396
