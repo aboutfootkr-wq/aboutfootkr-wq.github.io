@@ -7,7 +7,7 @@
 <meta name="description" content="about foot(어바웃풋) 발 전용 화장품 2종. 마치현 풋 베리어 로션 120ml 35,000원, 마치현 풋트러블케어 100ml 미스트 33,000원. 도매는 사업자등록 확인 후 별도 안내 (문의). 제조·화장품책임판매업자 (주)씨앤케이인터내셔널. 구매·도매 055-256-7396.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="about foot (어바웃풋)">
-<meta name="theme-color" content="#1E9E5A">
+<meta name="theme-color" content="#0E5A5F">
 <meta name="geo.region" content="KR-48">
 <meta name="geo.placename" content="창원시 마산합포구">
 <meta name="geo.position" content="35.220164;128.5820969">
@@ -37,6 +37,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/lead-popup.css">
+<link rel="stylesheet" href="../assets/cookie-consent.css">
 <style>
 /* cosmetics-only */
 .hero-cosmetics{padding-bottom:clamp(36px,5vw,64px)}
@@ -46,7 +48,7 @@
 .pf-badge{position:absolute;top:16px;left:16px;z-index:2;background:var(--green);color:#fff;border-radius:14px;padding:9px 14px;box-shadow:var(--shadow-sm)}
 .pf-badge b{display:block;font-family:var(--font-display);font-weight:800;font-size:19px;letter-spacing:.04em;line-height:1.1;text-transform:uppercase}
 .pf-badge span{font-family:var(--font-display);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.92}
-.pf-sticker{position:absolute;right:-8px;bottom:-14px;z-index:2;background:var(--red);color:#fff;border-radius:50%;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:24px;line-height:.9;transform:rotate(-7deg);box-shadow:0 18px 30px -16px rgba(230,57,70,.7)}
+.pf-sticker{position:absolute;right:-8px;bottom:-14px;z-index:2;background:var(--red);color:#fff;border-radius:50%;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:24px;line-height:.9;transform:rotate(-7deg);box-shadow:0 18px 30px -16px rgba(140,59,74,.55)}
 .pf-sticker small{font-size:10.5px;letter-spacing:.12em;margin-top:4px}
 
 .price-strip{background:var(--green);color:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
@@ -54,9 +56,9 @@
 @media(min-width:800px){.price-strip .wrap{grid-template-columns:repeat(3,1fr)}}
 .price-strip a,.price-strip div{display:flex;flex-direction:column;gap:4px;padding:24px 22px;text-decoration:none;color:#fff;border-top:1px solid rgba(255,255,255,.25)}
 @media(min-width:800px){.price-strip a,.price-strip div{border-top:0;border-left:1px solid rgba(255,255,255,.25)}.price-strip a:first-child,.price-strip div:first-child{border-left:0}}
-.price-strip small{font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#D8F5E3}
+.price-strip small{font-family:var(--font-display);font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#CFE7E8}
 .price-strip b{font-family:var(--font-display);font-weight:800;font-size:clamp(30px,4vw,44px);line-height:.95}
-.price-strip span{font-size:14.5px;color:#EAF9EF}
+.price-strip span{font-size:14.5px;color:#E4F2F2}
 .price-strip .ph{color:#fff;border-bottom-color:rgba(255,255,255,.6)}
 
 .lineup{display:grid;gap:14px;margin-bottom:clamp(28px,4vw,44px)}
@@ -110,13 +112,13 @@
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
     <div class="ticker-group">
-      <span>about foot · 발 전용 홈케어 2종</span><i>✦</i>
+      <span>발에 진심, 어바웃풋 · 발 전용 홈케어 2종</span><i>✦</i>
       <span>마치현 풋 베리어 로션 120ml · 35,000원</span><i>✦</i>
       <span>마치현 풋트러블케어 100ml · 33,000원</span><i>✦</i>
       <span>구매·도매 문의 055-256-7396</span><i>✦</i>
     </div>
     <div class="ticker-group">
-      <span>about foot · 발 전용 홈케어 2종</span><i>✦</i>
+      <span>발에 진심, 어바웃풋 · 발 전용 홈케어 2종</span><i>✦</i>
       <span>마치현 풋 베리어 로션 120ml · 35,000원</span><i>✦</i>
       <span>마치현 풋트러블케어 100ml · 33,000원</span><i>✦</i>
       <span>구매·도매 문의 055-256-7396</span><i>✦</i>
@@ -140,6 +142,7 @@
       <a href="#contact">구매 문의</a>
     </nav>
     <div class="hd-right">
+      <button type="button" class="lead-trigger hd-lead" data-lead-open>문의·이벤트</button>
       <a class="btn btn--call hd-cta" href="tel:+82552567396" aria-label="구매·도매 문의 055-256-7396">☎ 055-256-7396</a>
       <a class="hd-call-mini" href="tel:+82552567396" aria-label="구매·도매 문의 055-256-7396">☎ 055-256-7396</a>
       <details class="mnav">
@@ -153,6 +156,7 @@
           <a href="#wholesale">도매·OEM</a>
           <a href="#faq">자주 묻는 질문</a>
           <a href="#contact">구매 문의</a>
+          <button type="button" class="mnav-lead" data-lead-open>문의·이벤트 남기기</button>
           <a class="mnav-call" href="tel:+82552567396">☎ 055-256-7396 문의</a>
         </nav>
       </details>
@@ -166,7 +170,7 @@
     <div class="wrap">
       <div class="hero-grid hero-grid--even">
         <div class="hero-copy">
-          <p class="kicker kicker--red">about foot · 발 전용 홈케어 2종</p>
+          <p class="kicker kicker--red">발에 진심, 어바웃풋 · 발 전용 홈케어 2종</p>
           <h1 class="h1" id="hero-title">관리한 발을,<br><em>매일</em> 지키는 두 가지</h1>
           <p class="lead">
             <strong>마치현 풋 베리어 로션 120ml</strong>와 <strong>마치현 풋트러블케어 100ml 미스트</strong>는 13년 문제성 발 관리 샵이 자기 매장에서 쓰던 홈케어를 그대로 담은 발 전용 화장품입니다.
@@ -326,24 +330,24 @@
       <div class="product-grid">
         <figure class="product-media product-media--draw">
           <svg viewBox="0 0 300 400" role="img" aria-label="마치현 풋트러블케어 100ml 미스트 패키징 도해 — 스프레이형 용기">
-            <circle cx="150" cy="215" r="125" fill="#E6F6EC"/>
-            <g fill="#1E9E5A" opacity=".6">
+            <circle cx="150" cy="215" r="125" fill="#E7F2F2"/>
+            <g fill="#0E5A5F" opacity=".6">
               <circle cx="88" cy="130" r="4"/>
               <circle cx="70" cy="148" r="3"/>
               <circle cx="94" cy="158" r="2.6"/>
               <circle cx="64" cy="122" r="2.4"/>
               <circle cx="80" cy="108" r="2"/>
             </g>
-            <rect x="126" y="84" width="48" height="26" rx="9" fill="#E63946"/>
-            <rect x="96" y="92" width="34" height="11" rx="5" fill="#141916"/>
-            <rect x="134" y="110" width="32" height="42" rx="5" fill="#1E9E5A"/>
-            <rect x="106" y="150" width="88" height="194" rx="18" fill="#FFFFFF" stroke="#141916" stroke-width="2.5"/>
-            <rect x="118" y="198" width="64" height="104" rx="9" fill="#F8FAF7" stroke="#CFE3D5" stroke-width="1.5"/>
-            <text x="150" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#0E3B2E">about foot</text>
-            <line x1="128" y1="236" x2="172" y2="236" stroke="#CFE3D5" stroke-width="1"/>
-            <text x="150" y="258" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#14873F">Mist</text>
-            <text x="150" y="276" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#5C6961">100 ml</text>
-            <text x="150" y="292" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1" fill="#5C6961">FOOT CARE</text>
+            <rect x="126" y="84" width="48" height="26" rx="9" fill="#8C3B4A"/>
+            <rect x="96" y="92" width="34" height="11" rx="5" fill="#141C1D"/>
+            <rect x="134" y="110" width="32" height="42" rx="5" fill="#0E5A5F"/>
+            <rect x="106" y="150" width="88" height="194" rx="18" fill="#FFFFFF" stroke="#141C1D" stroke-width="2.5"/>
+            <rect x="118" y="198" width="64" height="104" rx="9" fill="#F5F8F8" stroke="#CFE0E0" stroke-width="1.5"/>
+            <text x="150" y="226" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#06282B">about foot</text>
+            <line x1="128" y1="236" x2="172" y2="236" stroke="#CFE0E0" stroke-width="1"/>
+            <text x="150" y="258" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0A4347">Mist</text>
+            <text x="150" y="276" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#5A6B6D">100 ml</text>
+            <text x="150" y="292" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="7.5" letter-spacing="1" fill="#5A6B6D">FOOT CARE</text>
           </svg>
           <figcaption>마치현 풋트러블케어 100ml — 미스트 패키징 (제품 사진 준비 중, 도해로 대체)</figcaption>
         </figure>
@@ -577,7 +581,7 @@
           <p>매장 판매용·관리 후 홈케어 제공용으로 소량 공급합니다. 도매가는 사업자등록 확인 후 별도 안내 (문의)하며, 최소 수량과 배송 조건은 상담에서 안내합니다.</p>
         </article>
         <article class="card card--ink">
-          <span class="tag tag--red" style="background:rgba(240,68,56,.22);color:#FFD9D6">02</span>
+          <span class="tag tag--red" style="background:rgba(178,86,104,.28);color:#F6DDE2">02</span>
           <h3>OEM 상담</h3>
           <p>자기 샵 이름의 홈케어 라인을 원하는 경우 OEM 위탁 생산 상담을 연결합니다. 현재 2종은 제조·화장품책임판매업자 (주)씨앤케이인터내셔널에서 생산합니다.</p>
         </article>
@@ -730,6 +734,7 @@
       <div class="footer-brand">
         <img class="logo" src="../assets/logo-aboutfoot-white.png" alt="about foot — 어바웃풋" width="84" height="64">
         <p>
+          <strong style="color:#fff">발에 진심, 어바웃풋</strong><br>
           마치현 풋 베리어 로션 120ml · 마치현 풋트러블케어 100ml 미스트<br>
           제조·화장품책임판매업자 (주)씨앤케이인터내셔널 (부산광역시 부산진구)<br>
           경상남도 창원시 마산합포구 용마로 77, 다이노스빌딩 202호<br>
@@ -757,6 +762,8 @@
           <li><a href="#faq">자주 묻는 질문</a></li>
           <li><a href="#blog">블로그</a></li>
           <li><a href="blog/why-foot-cosmetics.html">블로그 — 발 전용 화장품</a></li>
+          <li><button type="button" class="footer-link-btn" data-lead-open>문의·이벤트 남기기</button></li>
+          <li><a href="#" class="js-cookie-settings" data-cookie-settings>쿠키 설정 변경</a></li>
         </ul>
       </nav>
     </div>
@@ -903,6 +910,7 @@
       "@id": "https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/#brand-org",
       "name": "about foot (어바웃풋)",
       "alternateName": "어바웃풋",
+      "slogan": "발에 진심, 어바웃풋",
       "url": "https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/",
       "telephone": "+82-55-256-7396",
       "logo": "https://aboutfootkr-wq.github.io/assets/logo-aboutfoot.png",
@@ -1014,6 +1022,10 @@
   ]
 }
 </script>
+
+<script src="../assets/site-config.js" defer></script>
+<script src="../assets/tracking.js" defer></script>
+<script src="../assets/lead-popup.js" defer></script>
 
 </body>
 </html>

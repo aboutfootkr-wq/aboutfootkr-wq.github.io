@@ -7,7 +7,7 @@
 <meta name="description" content="13년 1인 샵의 어바웃풋 아카데미. 8주 체득형 문제성 발 관리 전문가 과정 — 주 2회×4시간, 기수당 2~3명, 6주차부터 실제 손님 실습. 3단계 체계·창업 코칭. 상담 055-256-7396.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="어바웃풋 아카데미">
-<meta name="theme-color" content="#1E9E5A">
+<meta name="theme-color" content="#0E5A5F">
 <meta name="geo.region" content="KR-48">
 <meta name="geo.placename" content="창원시 마산합포구">
 <meta name="geo.position" content="35.220164;128.5820969">
@@ -37,6 +37,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/lead-popup.css">
+<link rel="stylesheet" href="../assets/cookie-consent.css">
 <style>
 /* academy-only */
 .timeline{list-style:none;margin:0;padding:0;display:grid;gap:16px}
@@ -55,7 +57,7 @@
 .section--ink .steps li::before{color:var(--green-bright)}
 .section--ink .steps li:nth-child(even){border-top-color:var(--red-bright)}
 .section--ink .steps li:nth-child(even)::before{color:var(--red-bright)}
-.section--ink .steps p{color:#B9C7BE}
+.section--ink .steps p{color:#B4C5C7}
 .section--ink .steps h3{color:#fff}
 .hero-academy{padding-bottom:clamp(44px,6vw,80px)}
 .hero-academy .course-card{max-width:520px;margin-left:auto;width:100%}
@@ -69,13 +71,13 @@
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
     <div class="ticker-group">
-      <span>어바웃풋 아카데미 · 8주 체득형 전문가 과정</span><i>✦</i>
+      <span>발에 진심, 어바웃풋 아카데미 · 8주 체득형 전문가 과정</span><i>✦</i>
       <span>주 2회 × 4시간 · 총 64시간 · 기수당 2~3명</span><i>✦</i>
       <span>6주차부터 실제 손님 실습</span><i>✦</i>
       <span>상담 055-256-7396</span><i>✦</i>
     </div>
     <div class="ticker-group">
-      <span>어바웃풋 아카데미 · 8주 체득형 전문가 과정</span><i>✦</i>
+      <span>발에 진심, 어바웃풋 아카데미 · 8주 체득형 전문가 과정</span><i>✦</i>
       <span>주 2회 × 4시간 · 총 64시간 · 기수당 2~3명</span><i>✦</i>
       <span>6주차부터 실제 손님 실습</span><i>✦</i>
       <span>상담 055-256-7396</span><i>✦</i>
@@ -98,6 +100,7 @@
       <a href="#contact">상담</a>
     </nav>
     <div class="hd-right">
+      <button type="button" class="lead-trigger hd-lead" data-lead-open>문의·이벤트</button>
       <a class="btn btn--call hd-cta" href="tel:+82552567396" aria-label="전화 상담 055-256-7396">☎ 055-256-7396</a>
       <a class="hd-call-mini" href="tel:+82552567396" aria-label="전화 상담 055-256-7396">☎ 055-256-7396</a>
       <details class="mnav">
@@ -110,6 +113,7 @@
           <a href="#after">수료 후</a>
           <a href="#faq">자주 묻는 질문</a>
           <a href="#contact">상담</a>
+          <button type="button" class="mnav-lead" data-lead-open>문의·이벤트 남기기</button>
           <a class="mnav-call" href="tel:+82552567396">☎ 055-256-7396 상담</a>
         </nav>
       </details>
@@ -123,8 +127,8 @@
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="kicker kicker--white">어바웃풋 아카데미 · 창원</p>
-          <h1 class="h1" id="hero-title">발을 아는 사람이<br><span style="color:#fff;text-decoration:underline;text-decoration-color:var(--red-bright);text-decoration-thickness:6px;text-underline-offset:10px">발을 가르칩니다.</span></h1>
+          <p class="kicker kicker--white">발에 진심, 어바웃풋 아카데미 · 창원</p>
+          <h1 class="h1" id="hero-title">발에 진심인 사람이<br><span style="color:#fff;text-decoration:underline;text-decoration-color:var(--red-bright);text-decoration-thickness:6px;text-underline-offset:10px">함께 배웁니다.</span></h1>
           <p class="lead">
             <strong>어바웃풋 아카데미</strong>는 13년째 1인 샵을 운영하며 쌓은 문제성 발 관리의
             판단 기준을 그대로 가르치는 교육 과정입니다. 손기술을 먼저 외우게 하지 않고,
@@ -395,7 +399,7 @@
           <p>이론만 이어지면 처음 배우는 사람은 3시간 뒤에 이탈합니다. 모형 발톱이라도 손에 쥐여 드립니다.</p>
         </article>
         <article class="card card--ink">
-          <span class="tag tag--red" style="background:rgba(240,68,56,.22);color:#FFD9D6">02</span>
+          <span class="tag tag--red" style="background:rgba(178,86,104,.28);color:#F6DDE2">02</span>
           <h3>되돌릴 수 있는 것부터</h3>
           <p>싼 재료가 아니라, 실패해도 제거가 쉬운 재료부터 시작합니다. 과교정은 되돌리는 데 더 오래 걸립니다.</p>
         </article>
@@ -634,6 +638,7 @@
       <div class="footer-brand">
         <img class="logo" src="../assets/logo-aboutfoot-white.png" alt="about foot — 어바웃풋" width="84" height="64">
         <p>
+          <strong style="color:#fff">발에 진심, 어바웃풋</strong><br>
           문제성 발 관리 8주 체득형 전문가 과정<br>
           경상남도 창원시 마산합포구 용마로 77, 다이노스빌딩 202호<br>
           전화 <a href="tel:+82552567396">055-256-7396</a><br>
@@ -657,6 +662,8 @@
           <li><a href="#method">수업 방식</a></li>
           <li><a href="#after">수료 후</a></li>
           <li><a href="#faq">자주 묻는 질문</a></li>
+          <li><button type="button" class="footer-link-btn" data-lead-open>문의·이벤트 남기기</button></li>
+          <li><a href="#" class="js-cookie-settings" data-cookie-settings>쿠키 설정 변경</a></li>
         </ul>
       </nav>
     </div>
@@ -700,7 +707,7 @@
       "areaServed": {"@type": "AdministrativeArea", "name": "경상남도"},
       "knowsLanguage": "ko",
       "founder": {"@type": "Person", "name": "김민경", "jobTitle": "원장 · 강사"},
-      "slogan": "발을 아는 사람이 발을 가르칩니다"
+      "slogan": "발에 진심, 어바웃풋"
     },
     {
       "@type": "Course",
@@ -803,6 +810,10 @@
   ]
 }
 </script>
+
+<script src="../assets/site-config.js" defer></script>
+<script src="../assets/tracking.js" defer></script>
+<script src="../assets/lead-popup.js" defer></script>
 
 </body>
 </html>

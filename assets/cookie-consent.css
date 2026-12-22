@@ -1,0 +1,51 @@
+/* ==========================================================================
+   ABOUT FOOT — cookie consent banner (deep teal × white)
+   Used with assets/tracking.js (all 5 sites + 2 blog posts)
+   ========================================================================== */
+.af-consent-banner{
+  position:fixed;left:50%;bottom:18px;z-index:300;
+  width:min(calc(100% - 28px),780px);
+  transform:translateX(-50%) translateY(12px);
+  background:#fff;color:var(--ink);
+  border:2px solid var(--ink);border-top:6px solid var(--green);
+  border-radius:18px;padding:16px 20px 16px;
+  box-shadow:0 30px 60px -24px rgba(8,40,43,.55);
+  opacity:0;transition:opacity .2s ease,transform .2s ease;
+}
+.af-consent-banner.is-open{opacity:1;transform:translateX(-50%) translateY(0)}
+.af-consent-banner[hidden]{display:none}
+
+.af-consent-title{
+  display:flex;align-items:center;gap:9px;margin:0 0 6px;
+  font-family:var(--font-display);font-weight:800;font-size:17px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--green-deep);
+}
+.af-consent-title::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--red);flex:0 0 auto}
+.af-consent-text{margin:0 0 10px;font-size:13.5px;line-height:1.6;color:var(--ink-soft);max-width:66ch}
+.af-consent-current{margin:0 0 10px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.af-consent-actions{display:flex;flex-wrap:wrap;gap:8px}
+.af-consent-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:800;font-size:16px;letter-spacing:.04em;
+  padding:11px 18px;border-radius:var(--radius-pill);border:2px solid transparent;
+  cursor:pointer;line-height:1.1;transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.af-consent-btn--ghost{border-color:var(--ink);background:#fff;color:var(--ink)}
+.af-consent-btn--ghost:hover{background:var(--ink);color:#fff}
+.af-consent-btn--teal{background:var(--green-strong);border-color:var(--green-strong);color:#fff}
+.af-consent-btn--teal:hover{background:var(--green-deep);border-color:var(--green-deep)}
+.af-consent-btn.is-current{box-shadow:inset 0 0 0 2px var(--red-bright)}
+
+/* sit above the mobile call bar */
+@media(max-width:899px){
+  .af-consent-banner{bottom:calc(88px + env(safe-area-inset-bottom));padding:14px 16px}
+}
+@media(max-width:480px){
+  .af-consent-banner{width:calc(100% - 20px);border-radius:16px}
+  .af-consent-actions{display:grid;grid-template-columns:1fr}
+  .af-consent-btn{width:100%}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .af-consent-banner{transition:none}
+}
