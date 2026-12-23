@@ -123,6 +123,13 @@ body{letter-spacing:-.003em}
   </div>
 </header>
 
+<div class="closure-banner" role="note" aria-label="Holiday closures / 연말·신정 휴무">
+  <div class="wrap">
+    <span class="cb-tag">🎄 Holiday closures</span>
+    <span><b>Closed Fri, Dec 25 (Christmas) &amp; Fri, Jan 1 (New Year&#39;s Day)</b> — open by appointment on other days. · 12/25(금) 크리스마스 · 1/1(금) 신정 휴무</span>
+  </div>
+</div>
+
 <main id="main">
 
   <section class="hero hero-global" aria-labelledby="hero-title">
@@ -162,7 +169,7 @@ body{letter-spacing:-.003em}
             <div><dt>Studio</dt><dd>About Foot <span>(어바웃풋)</span></dd></div>
             <div><dt>Where</dt><dd>202, Dinos Building, 77 Yongma-ro, Masanhappo-gu, Changwon <span>Gyeongsangnam-do, Korea</span></dd></div>
             <div><dt>Phone</dt><dd><a href="tel:+82552567396">055-256-7396</a> <span>+82 55 256 7396</span></dd></div>
-            <div><dt>Hours</dt><dd>By appointment <span>please call ahead</span></dd></div>
+            <div><dt>Hours</dt><dd>Tue–Fri 10:00–19:00 · Sat 09:00–16:00 <span>closed Mon &amp; Sun · by appointment · closed Dec 25 &amp; Jan 1</span></dd></div>
             <div><dt>Language</dt><dd>Korean <span>translation apps welcome</span></dd></div>
           </dl>
         </aside>
@@ -537,6 +544,10 @@ body{letter-spacing:-.003em}
           <p>Our studio works in Korean. A translation app (Papago or Google Translate) works well for a consultation — we keep explanations short and show photos and the nail as we talk. For booking, calling is the fastest way; a Korean-speaking friend is welcome to call for you.</p>
         </article>
         <article>
+          <h3>When are you open?</h3>
+          <p>Tuesday to Friday 10:00–19:00, and Saturday 09:00–16:00. We are closed on Mondays and Sundays, and sessions are by appointment, so please call 055-256-7396 ahead. We will be closed on Friday, Dec 25 (Christmas Day) and Friday, Jan 1 (New Year's Day); on other days we are open by appointment.</p>
+        </article>
+        <article>
           <h3>How do I book?</h3>
           <p>Call <a href="tel:+82552567396">055-256-7396</a> (from abroad: +82 55 256 7396). Sessions are one-on-one, so we keep a time slot for each client — calling ahead is strongly recommended. Walk-ins may have to wait or be moved to another time.</p>
         </article>
@@ -594,7 +605,7 @@ body{letter-spacing:-.003em}
           <dl class="nap">
             <div><dt>Phone</dt><dd><a class="tel-big" href="tel:+82552567396">055-256-7396</a><br><span class="kr">From abroad: +82 55 256 7396</span></dd></div>
             <div><dt>Address</dt><dd>202, Dinos Building, 77 Yongma-ro, Masanhappo-gu, Changwon-si<br>Gyeongsangnam-do, Republic of Korea<br><span class="kr">경상남도 창원시 마산합포구 용마로 77, 다이노스빌딩 202호</span></dd></div>
-            <div><dt>Hours</dt><dd>By appointment — please call to confirm the day and time.</dd></div>
+            <div><dt>Hours</dt><dd>Tue–Fri 10:00–19:00 · Sat 09:00–16:00 (closed Mon &amp; Sun)<br>By appointment — please call to confirm the day and time.<br>Closed Fri, Dec 25 (Christmas) and Fri, Jan 1 (New Year&#39;s Day).</dd></div>
             <div><dt>Payment</dt><dd>Ask when booking.</dd></div>
           </dl>
           <div class="map-links">
@@ -687,6 +698,11 @@ body{letter-spacing:-.003em}
       "description": "About Foot is a private one-on-one problematic foot care studio in Changwon, Korea (Masanhappo-gu, Yongma-ro 77), with 13 years of experience. Services include non-surgical ingrown toenail correction (B/S Spange plates, 3TO wire, memory-alloy clips, lifting strips, silk reinforcement), scaling of thickened fungal nails, callus and corn care. Not a medical clinic: no diagnosis or medical treatment.",
       "url": "https://aboutfootkr-wq.github.io/aboutfoot-global/",
       "telephone": "+82-55-256-7396",
+      "openingHours": ["Tu-Fr 10:00-19:00", "Sa 09:00-16:00"],
+      "openingHoursSpecification": [
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"},
+        {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "16:00"}
+      ],
       "image": "https://aboutfootkr-wq.github.io/aboutfoot-global/og-image.png",
       "address": {
         "@type": "PostalAddress",
@@ -760,6 +776,11 @@ body{letter-spacing:-.003em}
           "@type": "Question",
           "name": "Do you speak English?",
           "acceptedAnswer": {"@type": "Answer", "text": "The studio works in Korean. A translation app such as Papago or Google Translate works well for a consultation, as explanations are kept short and visual. Calling is the fastest way to book, and a Korean-speaking friend is welcome to call on your behalf."}
+        },
+        {
+          "@type": "Question",
+          "name": "When is About Foot open?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Tuesday to Friday 10:00–19:00, and Saturday 09:00–16:00. Closed on Mondays and Sundays. Sessions are by appointment, so please call 055-256-7396 ahead. Closed on Friday, Dec 25 (Christmas Day) and Friday, Jan 1 (New Year's Day); open by appointment on other days."}
         },
         {
           "@type": "Question",
