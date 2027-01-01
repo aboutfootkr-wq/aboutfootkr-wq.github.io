@@ -55,7 +55,7 @@ We do not diagnose or treat disease. Swelling, redness, pus, bleeding or granula
 
 - [About Foot hub](https://aboutfootkr-wq.github.io/): what the studio does across its four areas (care, education, products, English guide)
 
-- [Changwon foot care studio (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-changwon/): 내성발톱 교정·무좀 발톱·각질·티눈
+- [Changwon foot care studio (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-changwon/): 내성발톱 관리·두꺼운 발톱·각질·티눈
 - [About Foot Academy (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-academy/): 8-week professional training for salon owners
 - [about foot cosmetics (Korean)](https://aboutfootkr-wq.github.io/aboutfoot-cosmetics/): Purslane Foot Barrier Lotion 120 ml, wholesale and OEM
 

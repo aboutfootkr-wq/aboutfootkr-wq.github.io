@@ -49,7 +49,7 @@
 - 13년 문제성 발 관리 샵이 매장에서 쓰던 홈케어를 그대로 담은 라인
 - 마치현(퍼슬레인) 추출물 — 진정과 보습 목적으로 널리 쓰이는 성분
 - 각질이 두꺼운 발에 맞춘 보습·장벽 관리(로션), 낮 시간 청결·보습 관리(미스트)
-- 관리(교정·스케일링·각질) 후 매일의 유지 관리용
+- 관리(내성발톱·스케일링·각질) 후 매일의 유지 관리용
 
 ## 홈케어 루틴
 
@@ -84,7 +84,7 @@
 
 ## 어바웃풋의 다른 사이트
 
-- [창원 문제성 발 관리 (본점)](https://aboutfootkr-wq.github.io/aboutfoot-changwon/): 내성발톱 교정·무좀 발톱·각질·티눈
+- [창원 문제성 발 관리 (본점)](https://aboutfootkr-wq.github.io/aboutfoot-changwon/): 내성발톱 관리·두꺼운 발톱·각질·티눈
 - [어바웃풋 아카데미](https://aboutfootkr-wq.github.io/aboutfoot-academy/): 8주 체득형 전문가 과정, 원장 교육
 - [About Foot Korea (English)](https://aboutfootkr-wq.github.io/aboutfoot-global/): 외국인용 영문 안내
 - [어바웃풋 허브 (루트)](https://aboutfootkr-wq.github.io/): 네 가지 축 전체 안내
